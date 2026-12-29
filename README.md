@@ -24,6 +24,10 @@ The text is read in your browser with [Tesseract.js](https://github.com/naptha/t
 2. In this folder, run `php artisan serve --port=8000` and open http://localhost:8000.
 3. The first time, create your account. It becomes the only login, and the setup page is then closed.
 
+On Windows, `scripts/start.ps1` does this for you: it starts MySQL if it is off, starts the app and opens it in the browser.
+For a desktop shortcut, use this as the target, with your own path:
+`powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\path\to\MacroTracker\scripts\start.ps1"`.
+
 To open it from a phone on the same Wi-Fi, run `php artisan serve --host=0.0.0.0 --port=8080` and visit
 `http://<this PC's IPv4 address>:8080`. Windows may ask to allow PHP through the firewall: allow private networks only.
 
